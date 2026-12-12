@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengguna · Pembukuan Potong Ayam Damartek</title>
+<meta name="claude:search" content="Pratinjau aplikasi web pembukuan usaha potong dan jual beli ayam dan bebek, dengan data contoh. Berisi beranda stok, kulakan per kilo, hitungan HPP setelah dipotong, penjualan, catatan busuk dan susut, biaya, pelanggan, pemasok dan laporan untung rugi harian atau bulanan. Tampilan hijau berbasis Bootstrap yang ramah HP.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-halaman="pengguna"><div style="background:#e8a317;color:#2b1d00;font-size:14px;padding:6px 12px;text-align:center">Pratinjau dengan data contoh (fiktif). Semua menu bisa diklik, tapi formulir tidak menyimpan data.</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-utama sticky-top">
+  <div class="container-xl">
+    <a class="navbar-brand fw-semibold" href="index.html"><i class="bi bi-egg-fried me-1"></i>Pembukuan Potong Ayam Damartek</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menuUtama">
+      <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-speedometer2 me-1"></i>Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="kulakan.html"><i class="bi bi-truck me-1"></i>Kulakan</a></li>
+                <li class="nav-item"><a class="nav-link" href="penjualan.html"><i class="bi bi-cart-check me-1"></i>Penjualan</a></li>
+                <li class="nav-item"><a class="nav-link" href="kerugian.html"><i class="bi bi-exclamation-triangle me-1"></i>Busuk/Susut</a></li>
+                <li class="nav-item"><a class="nav-link" href="biaya.html"><i class="bi bi-wallet2 me-1"></i>Biaya</a></li>
+                <li class="nav-item"><a class="nav-link" href="pelanggan.html"><i class="bi bi-people me-1"></i>Pelanggan</a></li>
+                <li class="nav-item"><a class="nav-link" href="pemasok.html"><i class="bi bi-shop me-1"></i>Pemasok</a></li>
+                <li class="nav-item"><a class="nav-link" href="laporan.html"><i class="bi bi-graph-up-arrow me-1"></i>Laporan</a></li>
+                <li class="nav-item"><a class="nav-link active" href="pengguna.html"><i class="bi bi-person-gear me-1"></i>Pengguna</a></li>
+              </ul>
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-person-circle me-1"></i>Pemilik <span class="badge text-bg-light ms-1">admin</span></a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="akun.html"><i class="bi bi-key me-1"></i>Ganti sandi</a></li>
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-right me-1"></i>Keluar</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+      </div>
+</nav>
+<main class="container-xl py-3">
+<h1 class="h4 mb-1">Pengguna aplikasi</h1>
+<p class="text-secondary small"><b>Admin</b> (pemilik): semua menu, laporan untung rugi, ubah dan hapus data, kelola pengguna.
+<b>Kasir</b> (karyawan): catat kulakan, penjualan, busuk/susut dan biaya; tidak bisa melihat laba atau menghapus data.</p>
+<div class="row g-3">
+  <div class="col-lg-4">
+    <form method="post" class="card kartu"><div class="card-body">
+      <h2 class="h6">Tambah pengguna</h2>
+      <input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="tambah">
+      <label class="form-label">Nama</label><input class="form-control mb-2" name="nama" required>
+      <label class="form-label">Username</label><input class="form-control mb-2" name="username" pattern="[a-z0-9_.]{3,30}" autocapitalize="none" required>
+      <label class="form-label">Sandi awal</label><input class="form-control mb-2" type="password" name="sandi" minlength="8" autocomplete="new-password" required>
+      <label class="form-label">Peran</label><select class="form-select mb-3" name="peran"><option value="kasir">Kasir / karyawan</option><option value="admin">Admin / pemilik</option></select>
+      <button class="btn btn-utama w-100"><i class="bi bi-person-plus me-1"></i>Buat akun</button>
+    </div></form>
+  </div>
+  <div class="col-lg-8"><div class="card kartu"><div class="table-responsive"><table class="table mb-0">
+    <thead><tr><th>Nama</th><th>Peran</th><th>Terakhir masuk</th><th></th></tr></thead>
+    <tbody>      <tr class="">
+        <td class="fw-semibold">Pemilik<div class="small text-secondary fw-normal">@admin</div></td>
+        <td><span class="badge text-bg-dark">admin</span></td>
+        <td class="small">12/12/2026 07:51</td>
+        <td class="text-end">
+          <a href="akun.html" class="btn btn-sm btn-outline-secondary">Ganti sandi saya</a>        </td>
+      </tr>
+          <tr class="">
+        <td class="fw-semibold">Karyawan Kasir<div class="small text-secondary fw-normal">@kasir</div></td>
+        <td><span class="badge text-bg-secondary">kasir</span></td>
+        <td class="small">12/12/2026 05:45</td>
+        <td class="text-end">
+                    <div class="d-flex flex-wrap gap-1 justify-content-end">
+            <form method="post"><input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="peran"><input type="hidden" name="id" value="2"><button class="btn btn-sm btn-outline-secondary">Jadikan admin</button></form>
+            <form method="post"><input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="aktif"><input type="hidden" name="id" value="2"><button class="btn btn-sm btn-outline-danger">Nonaktifkan</button></form>
+            <form method="post" class="d-flex gap-1"><input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="reset"><input type="hidden" name="id" value="2"><input type="password" name="sandi" class="form-control form-control-sm" style="width:8rem" placeholder="sandi baru" minlength="8" autocomplete="new-password" required><button class="btn btn-sm btn-outline-secondary">Reset</button></form>
+          </div>
+                  </td>
+      </tr>
+    </tbody>
+  </table></div></div></div>
+</div>
+</main>
+<footer class="container-xl pb-4 small text-secondary">Pembukuan potong &amp; jual beli ayam dan bebek</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/app.js"></script>
+<div id="pesanPratinjau" style="display:none;position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:2000;max-width:92vw" class="alert alert-dark shadow mb-0">Ini pratinjau. Di aplikasi asli, data ini tersimpan ke database.</div>
+<script>{
+const kotak=document.getElementById('pesanPratinjau');let t;
+document.addEventListener('submit',function(ev){ev.preventDefault();ev.stopImmediatePropagation();
+ if(document.body.dataset.halaman==='login'){location.href='index.html';return;}
+ kotak.style.display='block';clearTimeout(t);t=setTimeout(()=>kotak.style.display='none',3500);},true);
+document.querySelectorAll('[onclick]').forEach(b=>b.removeAttribute('onclick'));
+}</script>
+</body>
+</html>

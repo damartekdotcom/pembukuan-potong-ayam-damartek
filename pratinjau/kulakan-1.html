@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kulakan K-20261201-01 · Pembukuan Potong Ayam Damartek</title>
+<meta name="claude:search" content="Pratinjau aplikasi web pembukuan usaha potong dan jual beli ayam dan bebek, dengan data contoh. Berisi beranda stok, kulakan per kilo, hitungan HPP setelah dipotong, penjualan, catatan busuk dan susut, biaya, pelanggan, pemasok dan laporan untung rugi harian atau bulanan. Tampilan hijau berbasis Bootstrap yang ramah HP.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-halaman="kulakan-1"><div style="background:#e8a317;color:#2b1d00;font-size:14px;padding:6px 12px;text-align:center">Pratinjau dengan data contoh (fiktif). Semua menu bisa diklik, tapi formulir tidak menyimpan data.</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-utama sticky-top">
+  <div class="container-xl">
+    <a class="navbar-brand fw-semibold" href="index.html"><i class="bi bi-egg-fried me-1"></i>Pembukuan Potong Ayam Damartek</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menuUtama">
+      <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-speedometer2 me-1"></i>Beranda</a></li>
+                <li class="nav-item"><a class="nav-link active" href="kulakan.html"><i class="bi bi-truck me-1"></i>Kulakan</a></li>
+                <li class="nav-item"><a class="nav-link" href="penjualan.html"><i class="bi bi-cart-check me-1"></i>Penjualan</a></li>
+                <li class="nav-item"><a class="nav-link" href="kerugian.html"><i class="bi bi-exclamation-triangle me-1"></i>Busuk/Susut</a></li>
+                <li class="nav-item"><a class="nav-link" href="biaya.html"><i class="bi bi-wallet2 me-1"></i>Biaya</a></li>
+                <li class="nav-item"><a class="nav-link" href="pelanggan.html"><i class="bi bi-people me-1"></i>Pelanggan</a></li>
+                <li class="nav-item"><a class="nav-link" href="pemasok.html"><i class="bi bi-shop me-1"></i>Pemasok</a></li>
+                <li class="nav-item"><a class="nav-link" href="laporan.html"><i class="bi bi-graph-up-arrow me-1"></i>Laporan</a></li>
+                <li class="nav-item"><a class="nav-link" href="pengguna.html"><i class="bi bi-person-gear me-1"></i>Pengguna</a></li>
+              </ul>
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-person-circle me-1"></i>Pemilik <span class="badge text-bg-light ms-1">admin</span></a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="akun.html"><i class="bi bi-key me-1"></i>Ganti sandi</a></li>
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-right me-1"></i>Keluar</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+      </div>
+</nav>
+<main class="container-xl py-3">
+    <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+      <div>
+        <h1 class="h4 mb-1">K-20261201-01 <span class="badge badge-bebek">Bebek</span>
+          <span class="badge text-bg-secondary">selesai</span></h1>
+        <div class="text-secondary small">1 Des 2026 · Pak Darto (peternak bebek) · dibeli hidup, 5 ekor</div>
+        <div class="small">Contoh hitungan di README</div>      </div>
+      <div class="d-flex flex-wrap gap-2 no-print">
+                        <a class="btn btn-outline-secondary btn-sm" href="kulakan-baru.html"><i class="bi bi-pencil me-1"></i>Ubah</a>
+        <form method="post" class="d-inline"><input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="status"><input type="hidden" name="id" value="1">
+          <input type="hidden" name="status" value="aktif">
+          <button class="btn btn-outline-dark btn-sm"><i class="bi bi-arrow-counterclockwise me-1"></i>Buka lagi</button></form>
+        <form method="post" action="kulakan.php" class="d-inline" data-tanya="Hapus kulakan K-20261201-01?"><input type="hidden" name="token" value=""><input type="hidden" name="aksi" value="hapus"><input type="hidden" name="id" value="1"><button class="btn btn-sm btn-outline-danger" title="Hapus"><i class="bi bi-trash"></i></button></form>              </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-6 col-lg-3"><div class="card kartu h-100"><div class="card-body"><div class="d-flex justify-content-between text-secondary small"><span>Berat dibeli</span><i class="bi bi-basket"></i></div><div class="fs-4 fw-semibold mt-1 ">10 kg</div><div class="small text-secondary">@ Rp 30.000/kg</div></div></div></div>      <div class="col-6 col-lg-3"><div class="card kartu h-100"><div class="card-body"><div class="d-flex justify-content-between text-secondary small"><span>Hasil potong</span><i class="bi bi-scissors"></i></div><div class="fs-4 fw-semibold mt-1 ">7 kg</div><div class="small text-secondary">Susut potong 3 kg · rendemen 70,0%</div></div></div></div>      <div class="col-6 col-lg-3"><div class="card kartu h-100"><div class="card-body"><div class="d-flex justify-content-between text-secondary small"><span>Terjual</span><i class="bi bi-cart-check"></i></div><div class="fs-4 fw-semibold mt-1 ">6 kg</div><div class="small text-secondary">Busuk/susut 1 kg</div></div></div></div>      <div class="col-6 col-lg-3"><div class="card kartu h-100"><div class="card-body"><div class="d-flex justify-content-between text-secondary small"><span>Sisa stok</span><i class="bi bi-box-seam"></i></div><div class="fs-4 fw-semibold mt-1 ">0 kg</div><div class="small text-secondary">Nilai modal Rp 0</div></div></div></div>    </div>
+
+        <div class="card kartu rumus mb-3"><div class="card-body">
+      <h2 class="h6 mb-3">Hitungan untung rugi</h2>
+      <dl class="row mb-0 small">
+        <dt class="col-7 col-md-5">Harga beli</dt><dd class="col-5 col-md-7 angka text-md-start">10 kg × Rp 30.000 = <b>Rp 300.000</b></dd>
+        <dt class="col-7 col-md-5">Biaya potong + transport + lain</dt><dd class="col-5 col-md-7 angka text-md-start">Rp 20.000 + Rp 10.000 + Rp 0 = <b>Rp 30.000</b></dd>
+        <dt class="col-7 col-md-5">Total modal</dt><dd class="col-5 col-md-7 angka text-md-start"><b>Rp 330.000</b></dd>
+        <dt class="col-7 col-md-5">HPP per kg daging (modal ÷ hasil potong)</dt><dd class="col-5 col-md-7 angka text-md-start">Rp 330.000 ÷ 7 kg = <b>Rp 47.143/kg</b></dd>
+        <dt class="col-7 col-md-5">Pendapatan</dt><dd class="col-5 col-md-7 angka text-md-start">6 kg terjual, rata-rata Rp 60.000/kg = <b>Rp 360.000</b></dd>
+        <dt class="col-7 col-md-5">Modal yang terjual</dt><dd class="col-5 col-md-7 angka text-md-start">6 kg × Rp 47.143 = Rp 282.857</dd>
+        <dt class="col-7 col-md-5">Rugi busuk/susut</dt><dd class="col-5 col-md-7 angka text-md-start text-warning">1 kg × Rp 47.143 = Rp 47.143</dd>
+        <dt class="col-7 col-md-5">Laba sejauh ini</dt><dd class="col-5 col-md-7 angka text-md-start"><span class="fs-5 fw-semibold text-success">Rp 30.000</span> (margin 8,3%)</dd>
+              </dl>
+    </div></div>
+    
+    <div class="row g-3">
+      <div class="col-lg-7"><div class="card kartu">
+        <div class="card-header">Penjualan dari kulakan ini</div>
+        <div class="table-responsive"><table class="table table-sm mb-0">
+          <thead><tr><th>Tanggal</th><th>Pelanggan</th><th class="angka">Berat</th><th class="angka">Harga/kg</th><th class="angka">Total</th></tr></thead>
+          <tbody>            <tr><td>1 Des 2026</td><td>Warung Makan Bu Sri<div class="small text-secondary">Daging potong</div></td>
+            <td class="angka">4 kg</td><td class="angka">Rp 60.000</td><td class="angka">Rp 240.000</td></tr>
+                      <tr><td>2 Des 2026</td><td>Umum<div class="small text-secondary">Daging potong</div></td>
+            <td class="angka">2 kg</td><td class="angka">Rp 60.000</td><td class="angka">Rp 120.000</td></tr>
+          </tbody>
+        </table></div>
+      </div></div>
+      <div class="col-lg-5"><div class="card kartu">
+        <div class="card-header">Busuk / susut / hilang</div>
+        <div class="table-responsive"><table class="table table-sm mb-0">
+          <thead><tr><th>Tanggal</th><th>Jenis</th><th class="angka">Berat</th><th class="angka">Nilai</th></tr></thead>
+          <tbody>            <tr><td>3 Des 2026</td><td>busuk<div class="small text-secondary">Tidak laku 2 hari, bau</div></td><td class="angka">1 kg</td>
+            <td class="angka text-warning">Rp 47.143</td></tr>
+          </tbody>
+        </table></div>
+      </div></div>
+    </div>
+    </main>
+<footer class="container-xl pb-4 small text-secondary">Pembukuan potong &amp; jual beli ayam dan bebek</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/app.js"></script>
+<div id="pesanPratinjau" style="display:none;position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:2000;max-width:92vw" class="alert alert-dark shadow mb-0">Ini pratinjau. Di aplikasi asli, data ini tersimpan ke database.</div>
+<script>{
+const kotak=document.getElementById('pesanPratinjau');let t;
+document.addEventListener('submit',function(ev){ev.preventDefault();ev.stopImmediatePropagation();
+ if(document.body.dataset.halaman==='login'){location.href='index.html';return;}
+ kotak.style.display='block';clearTimeout(t);t=setTimeout(()=>kotak.style.display='none',3500);},true);
+document.querySelectorAll('[onclick]').forEach(b=>b.removeAttribute('onclick'));
+}</script>
+</body>
+</html>

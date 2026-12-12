@@ -1,0 +1,5 @@
+inc/config.php
+*.sqlite
+*.zip
+.env
+.DS_Store
